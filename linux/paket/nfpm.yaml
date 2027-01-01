@@ -1,0 +1,31 @@
+name: kadran
+arch: ${MIMARI}
+version: ${SURUM}
+section: utils
+maintainer: isibilir.io
+vendor: isibilir.io
+homepage: https://isibilir.io
+license: MIT
+description: |
+  Watch this computer's performance from a tablet or phone
+  Shows temperatures, load, power, drives, network and FPS in the browser of any device on your local network.
+contents:
+  - src: cikti/kadran
+    dst: /usr/bin/kadran
+  - src: paket/kadran.desktop
+    dst: /usr/share/applications/kadran.desktop
+  - src: kadran.png
+    dst: /usr/share/icons/hicolor/256x256/apps/kadran.png
+  - src: lisanslar.txt
+    dst: /usr/share/doc/kadran/copyright
+scripts:
+  preremove: paket/kaldirmadan-once.sh
+recommends:
+  - xdg-utils
+suggests:
+  - mangohud
+overrides:
+  deb:
+    recommends: [xdg-utils, "pkexec | policykit-1"]
+  rpm:
+    recommends: [xdg-utils, polkit]

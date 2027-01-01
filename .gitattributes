@@ -1,0 +1,5 @@
+*.manifest -text
+*.ps1 -text
+*.png binary
+*.cs -text
+*.ico binary

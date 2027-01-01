@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kadran
+Comment=Watch this computer from a tablet or phone
+Comment[tr]=Bu bilgisayarı tabletten ya da telefondan izle
+Exec=kadran
+Icon=kadran
+Terminal=false
+Categories=System;Monitor;

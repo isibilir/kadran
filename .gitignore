@@ -1,0 +1,5 @@
+# İndirilen programlar repoya girmez
+araclar/
+# Derlenen programlar Releases bölümünde yayımlanır
+/Kadran.exe
+/Kadran-Setup.exe

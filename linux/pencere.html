@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kadran</title><link rel="icon" href="simge.png">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#101312;color:#eef2ef;font:16px/1.5 system-ui,"Noto Sans",sans-serif;display:flex;justify-content:center;padding:clamp(16px,5vh,56px) 16px}
+main{width:100%;max-width:620px}header{display:flex;align-items:center;gap:14px;margin-bottom:22px}header img{width:52px;height:52px}h1{font-size:26px;margin:0;line-height:1.2}h2{font-size:18px;margin:34px 0 4px}
+p{margin:0}.s{color:#aab5b1}#adres{margin:8px 0 10px;font-size:clamp(24px,6.4vw,34px);font-weight:700;line-height:1.3;overflow-wrap:anywhere;user-select:all}
+.d{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}button,.b{font:inherit;color:#eef2ef;background:#343c39;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;text-decoration:none}.ana{background:#00a888;color:#081411;font-weight:600}
+button:disabled{opacity:.5;cursor:default}button:focus-visible,.b:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #5fe0c6;outline-offset:2px}
+label.a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:14px 0;border-bottom:1px solid #2a312f;cursor:pointer}label.a input{width:20px;height:20px;margin:3px 0 0;accent-color:#00a888}label.a b{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between}label.a i{font-style:normal;font-weight:400;color:#5fd6bd}label.a span{grid-column:2}
+code{display:block;flex:1;min-width:0;background:#1b201e;border-radius:8px;padding:10px 14px;font:14px/1.5 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}.k{display:flex;gap:10px;align-items:stretch;margin:8px 0 14px}
+#msg{margin-top:12px;min-height:1.5em;overflow-wrap:anywhere}footer{margin-top:40px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 18px}a{color:#aab5b1}
+</style></head><body><main id="m"></main>
+<script>
+"use strict";
+const $=(t,a,...k)=>{const e=document.createElement(t);for(const x in a||{})x==="on"?e.addEventListener("click",a.on):x in e&&x!=="for"?e[x]=a[x]:e.setAttribute(x,a[x]);e.append(...k.filter(x=>x!=null));return e};
+const al=async(y,g)=>{const r=await fetch(y,g?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(g)}:{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()};
+const M=document.getElementById("m");let T={};
+const kod=t=>{const b=$("button",{on:async()=>{try{await navigator.clipboard.writeText(t);b.textContent="✓";setTimeout(()=>b.textContent=T.l_kopyala,1500)}catch{}}},T.l_kopyala);return $("div",{className:"k"},$("code",{},t),b)};
+function ciz(d,mesaj){
+  T=d.metin;document.documentElement.lang=d.dil;
+  const kutu=d.adim.map(a=>{const i=$("input",{type:"checkbox",checked:!a.var&&!a.durum,disabled:a.var,value:a.id});i.addEventListener("change",dene);return{i,el:$("label",{className:"a"},i,$("b",{},a.ad,a.durum?$("i",{},a.durum):null),$("span",{className:"s"},a.acik))}});
+  const msg=$("p",{id:"msg",role:"status"},mesaj||""),kur=$("button",{className:"ana",on:async()=>{
+    const is=kutu.filter(k=>k.i.checked&&!k.i.disabled).map(k=>k.i.value);kur.disabled=true;kutu.forEach(k=>k.i.disabled=true);msg.textContent=T.k_kuruluyor;
+    let s;try{s=(await al("pencere/kur",{is})).hata||T.k_hazir}catch{s=T.k_eksik}
+    ciz(await al("pencere.json"),s)}},T.k_kur);
+  function dene(){kur.disabled=!kutu.some(k=>k.i.checked&&!k.i.disabled)}
+  M.replaceChildren($("header",{},$("img",{src:"simge.png",alt:""}),$("h1",{},T.w_calisiyor)),
+    $("p",{className:"s"},T.w_adres),$("div",{id:"adres"},...(d.adres.length?d.adres.map(x=>$("div",{},x)):[T.w_agyok])),$("p",{className:"s"},T.l_acik),
+    $("div",{className:"d"},$("a",{className:"b",href:"/",target:"_blank",rel:"noopener"},T.w_ac),$("button",{on:async()=>{try{await al("pencere/kapat",{})}catch{}M.replaceChildren($("h1",{},T.l_kapandi))}},T.w_kapat)),
+    $("h2",{},T.l_kur),$("p",{className:"s"},T.l_alt),...kutu.map(k=>k.el),$("div",{className:"d"},kur),msg,
+    $("h2",{},T.l_fps),...(d.mango?[]:[$("p",{className:"s"},T.l_fps2),kod(d.mangoKomut)]),$("p",{className:"s"},T.l_fps3),kod(d.oyunKomut),
+    $("footer",{className:"s"},$("span",{},"Kadran "+d.surum),$("a",{href:"https://isibilir.io",target:"_blank",rel:"noopener"},T.w_yapan),$("a",{href:"https://isibilir.io/privacy/",target:"_blank",rel:"noopener"},T.w_gizlilik)));
+  dene();
+}
+al("pencere.json").then(d=>ciz(d));
+</script></body></html>

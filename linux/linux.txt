@@ -1,0 +1,210 @@
+# Yalnızca Linux sürümünün metinleri. Ortak metinler ../uygulama/diller.txt dosyasındadır.
+
+[tr]
+l_acik=Bu sekmeyi kapatabilirsin, Kadran çalışmaya devam eder. Yeniden açmak için uygulama menüsünden Kadran'ı seç.
+l_kur=Kurulum
+l_alt=İşaretli olanlar kurulur. Linux bir kez yönetici parolanı sorar.
+l_guc=İşlemci gücü
+l_guc2=Watt değeri için. Linux bunu sadece yöneticiye gösterdiğinden bir servis kurulur, panel kapanınca o da durur. İsteğe bağlı.
+l_fan=Fan ve SATA disk sensörleri
+l_fan2=Anakart fanları ya da SATA disk sıcaklığı görünmüyorsa kur. İsteğe bağlı.
+l_menu=Uygulama menüsü
+l_menu2=Kadran'ı ev klasörüne kopyalar, menüden açarsın.
+l_fps=Oyunlarda FPS
+l_fps2=FPS için MangoHud gerekir. Terminalde kurabilirsin:
+l_fps3=Steam'de oyuna sağ tıkla, Özellikler > Başlatma Seçenekleri kutusuna şunu yaz:
+l_kapandi=Kadran kapandı. Bu sekmeyi kapatabilirsin.
+l_elle=Yönetici izni alınamadı. Terminalde şunu çalıştır: {0}
+l_donanimyok=Uygun donanım bulunamadı
+l_duvaryok=Güvenlik duvarı kapalı, izin gerekmiyor
+l_kopyala=Kopyala
+
+[en]
+l_acik=You can close this tab, Kadran keeps running. To open it again, choose Kadran from the applications menu.
+l_kur=Setup
+l_alt=Ticked items are installed. Linux asks for your administrator password once.
+l_guc=Processor power
+l_guc2=For the watt value. Linux shows it only to the administrator, so a service is installed. When the panel closes, it stops too. Optional.
+l_fan=Fan and SATA drive sensors
+l_fan2=Install this if motherboard fans or SATA drive temperatures don't show up. Optional.
+l_menu=Applications menu
+l_menu2=Copies Kadran to your home folder, and you open it from the menu.
+l_fps=FPS in games
+l_fps2=FPS needs MangoHud. You can install it in a terminal:
+l_fps3=In Steam, right-click the game and type this in Properties > Launch Options:
+l_kapandi=Kadran has closed. You can close this tab.
+l_elle=Administrator permission was not granted. Run this in a terminal: {0}
+l_donanimyok=No matching hardware found
+l_duvaryok=The firewall is off, no permission needed
+l_kopyala=Copy
+
+[de]
+l_acik=Du kannst diesen Tab schließen, Kadran läuft weiter. Um es wieder zu öffnen, wähle Kadran im Anwendungsmenü.
+l_kur=Einrichtung
+l_alt=Markierte Einträge werden installiert. Linux fragt einmal nach deinem Administratorpasswort.
+l_guc=Prozessorleistung
+l_guc2=Für den Wattwert. Linux zeigt ihn nur dem Administrator, deshalb wird ein Dienst installiert. Wird das Panel geschlossen, stoppt auch er. Optional.
+l_fan=Lüfter- und SATA-Sensoren
+l_fan2=Installiere das, wenn Mainboard-Lüfter oder die Temperatur der SATA-Laufwerke fehlen. Optional.
+l_menu=Anwendungsmenü
+l_menu2=Kopiert Kadran in deinen Benutzerordner, du öffnest es dann im Menü.
+l_fps=FPS in Spielen
+l_fps2=Für FPS wird MangoHud benötigt. Installation im Terminal:
+l_fps3=Klicke in Steam mit rechts auf das Spiel und gib unter Eigenschaften > Startoptionen ein:
+l_kapandi=Kadran wurde beendet. Du kannst diesen Tab schließen.
+l_elle=Keine Administratorrechte erhalten. Führe dies im Terminal aus: {0}
+l_donanimyok=Keine passende Hardware gefunden
+l_duvaryok=Die Firewall ist aus, keine Freigabe nötig
+l_kopyala=Kopieren
+
+[fr]
+l_acik=Tu peux fermer cet onglet, Kadran continue de fonctionner. Pour le rouvrir, choisis Kadran dans le menu des applications.
+l_kur=Installation
+l_alt=Les éléments cochés sont installés. Linux demande une fois ton mot de passe administrateur.
+l_guc=Puissance du processeur
+l_guc2=Pour la valeur en watts. Linux ne la montre qu'à l'administrateur, un service est donc installé. Quand le panneau se ferme, il s'arrête aussi. Facultatif.
+l_fan=Capteurs de ventilateurs et disques SATA
+l_fan2=À installer si les ventilateurs de la carte mère ou la température des disques SATA ne s'affichent pas. Facultatif.
+l_menu=Menu des applications
+l_menu2=Copie Kadran dans ton dossier personnel, tu l'ouvres ensuite depuis le menu.
+l_fps=FPS dans les jeux
+l_fps2=Les FPS nécessitent MangoHud. Installation dans un terminal :
+l_fps3=Dans Steam, fais un clic droit sur le jeu et saisis ceci dans Propriétés > Options de lancement :
+l_kapandi=Kadran est fermé. Tu peux fermer cet onglet.
+l_elle=Autorisation administrateur refusée. Exécute ceci dans un terminal : {0}
+l_donanimyok=Aucun matériel compatible trouvé
+l_duvaryok=Le pare-feu est désactivé, aucune autorisation nécessaire
+l_kopyala=Copier
+
+[es]
+l_acik=Puedes cerrar esta pestaña, Kadran sigue funcionando. Para abrirlo de nuevo, elige Kadran en el menú de aplicaciones.
+l_kur=Instalación
+l_alt=Se instala lo marcado. Linux pide una vez tu contraseña de administrador.
+l_guc=Potencia del procesador
+l_guc2=Para el valor en vatios. Linux solo lo muestra al administrador, por eso se instala un servicio. Al cerrar el panel también se detiene. Opcional.
+l_fan=Sensores de ventiladores y discos SATA
+l_fan2=Instálalo si no aparecen los ventiladores de la placa base o la temperatura de los discos SATA. Opcional.
+l_menu=Menú de aplicaciones
+l_menu2=Copia Kadran en tu carpeta personal y lo abres desde el menú.
+l_fps=FPS en juegos
+l_fps2=Los FPS necesitan MangoHud. Puedes instalarlo en una terminal:
+l_fps3=En Steam, haz clic derecho en el juego y escribe esto en Propiedades > Parámetros de lanzamiento:
+l_kapandi=Kadran se ha cerrado. Puedes cerrar esta pestaña.
+l_elle=No se obtuvo permiso de administrador. Ejecuta esto en una terminal: {0}
+l_donanimyok=No se encontró hardware compatible
+l_duvaryok=El cortafuegos está desactivado, no hace falta permiso
+l_kopyala=Copiar
+
+[ru]
+l_acik=Эту вкладку можно закрыть, Kadran продолжит работать. Чтобы открыть снова, выберите Kadran в меню приложений.
+l_kur=Установка
+l_alt=Устанавливаются отмеченные пункты. Linux один раз спросит пароль администратора.
+l_guc=Мощность процессора
+l_guc2=Для значения в ваттах. Linux показывает его только администратору, поэтому устанавливается служба. Когда панель закрыта, она тоже останавливается. Необязательно.
+l_fan=Датчики вентиляторов и SATA-дисков
+l_fan2=Установите, если не видно вентиляторов материнской платы или температуры SATA-дисков. Необязательно.
+l_menu=Меню приложений
+l_menu2=Копирует Kadran в домашнюю папку, открывать можно из меню.
+l_fps=FPS в играх
+l_fps2=Для FPS нужен MangoHud. Установка в терминале:
+l_fps3=В Steam щёлкните игру правой кнопкой и введите в Свойства > Параметры запуска:
+l_kapandi=Kadran закрыт. Эту вкладку можно закрыть.
+l_elle=Права администратора не получены. Выполните в терминале: {0}
+l_donanimyok=Подходящее оборудование не найдено
+l_duvaryok=Брандмауэр выключен, разрешение не нужно
+l_kopyala=Копировать
+
+[az]
+l_acik=Bu vərəqi bağlaya bilərsən, Kadran işləməyə davam edir. Yenidən açmaq üçün tətbiq menyusundan Kadranı seç.
+l_kur=Quraşdırma
+l_alt=İşarələnənlər quraşdırılır. Linux bir dəfə administrator parolunu soruşur.
+l_guc=Prosessor gücü
+l_guc2=Vat dəyəri üçün. Linux bunu yalnız administratora göstərdiyi üçün bir xidmət quraşdırılır, panel bağlananda o da dayanır. İstəyə bağlıdır.
+l_fan=Ventilyator və SATA disk sensorları
+l_fan2=Ana plata ventilyatorları və ya SATA disk temperaturu görünmürsə quraşdır. İstəyə bağlıdır.
+l_menu=Tətbiq menyusu
+l_menu2=Kadranı ev qovluğuna kopyalayır, menyudan açırsan.
+l_fps=Oyunlarda FPS
+l_fps2=FPS üçün MangoHud lazımdır. Terminalda quraşdıra bilərsən:
+l_fps3=Steam-də oyuna sağ kliklə, Xüsusiyyətlər > Başlatma Seçimləri xanasına bunu yaz:
+l_kapandi=Kadran bağlandı. Bu vərəqi bağlaya bilərsən.
+l_elle=Administrator icazəsi alınmadı. Terminalda bunu işə sal: {0}
+l_donanimyok=Uyğun avadanlıq tapılmadı
+l_duvaryok=Təhlükəsizlik divarı bağlıdır, icazə lazım deyil
+l_kopyala=Kopyala
+
+[zh]
+l_acik=可以关闭此标签页，Kadran 会继续运行。要再次打开，请在应用程序菜单中选择 Kadran。
+l_kur=安装
+l_alt=将安装勾选的项目。Linux 会询问一次管理员密码。
+l_guc=处理器功耗
+l_guc2=用于显示瓦数。Linux 只向管理员显示此数值，因此会安装一个服务，面板关闭后它也会停止。可选。
+l_fan=风扇和 SATA 硬盘传感器
+l_fan2=如果看不到主板风扇或 SATA 硬盘温度，请安装此项。可选。
+l_menu=应用程序菜单
+l_menu2=将 Kadran 复制到主文件夹，之后从菜单打开。
+l_fps=游戏 FPS
+l_fps2=显示 FPS 需要 MangoHud。可在终端中安装：
+l_fps3=在 Steam 中右键点击游戏，在“属性 > 启动选项”中输入：
+l_kapandi=Kadran 已关闭。可以关闭此标签页。
+l_elle=未获得管理员权限。请在终端运行：{0}
+l_donanimyok=未找到匹配的硬件
+l_duvaryok=防火墙已关闭，无需授权
+l_kopyala=复制
+
+[ja]
+l_acik=このタブは閉じてもかまいません。Kadran は動作を続けます。もう一度開くには、アプリケーションメニューから Kadran を選びます。
+l_kur=セットアップ
+l_alt=チェックした項目をインストールします。Linux が管理者パスワードを一度だけ尋ねます。
+l_guc=CPU の電力
+l_guc2=ワット数の表示に使います。Linux はこの値を管理者にしか見せないため、サービスをインストールします。パネルを閉じるとサービスも止まります。任意。
+l_fan=ファンと SATA ドライブのセンサー
+l_fan2=マザーボードのファンや SATA ドライブの温度が表示されない場合にインストールします。任意。
+l_menu=アプリケーションメニュー
+l_menu2=Kadran をホームフォルダーにコピーします。メニューから開けます。
+l_fps=ゲームの FPS
+l_fps2=FPS には MangoHud が必要です。ターミナルでインストールできます：
+l_fps3=Steam でゲームを右クリックし、プロパティ > 起動オプション に次を入力します：
+l_kapandi=Kadran を終了しました。このタブを閉じてかまいません。
+l_elle=管理者権限を取得できませんでした。ターミナルで次を実行してください：{0}
+l_donanimyok=対応するハードウェアが見つかりません
+l_duvaryok=ファイアウォールが無効なので許可は不要です
+l_kopyala=コピー
+
+[ko]
+l_acik=이 탭을 닫아도 Kadran은 계속 실행됩니다. 다시 열려면 애플리케이션 메뉴에서 Kadran을 선택하세요.
+l_kur=설치
+l_alt=선택한 항목을 설치합니다. Linux가 관리자 암호를 한 번 묻습니다.
+l_guc=프로세서 전력
+l_guc2=와트 값을 위한 항목입니다. Linux는 이 값을 관리자에게만 보여 주므로 서비스를 설치합니다. 패널을 닫으면 서비스도 멈춥니다. 선택 사항.
+l_fan=팬 및 SATA 디스크 센서
+l_fan2=메인보드 팬이나 SATA 디스크 온도가 보이지 않으면 설치하세요. 선택 사항.
+l_menu=애플리케이션 메뉴
+l_menu2=Kadran을 홈 폴더에 복사합니다. 메뉴에서 열면 됩니다.
+l_fps=게임 FPS
+l_fps2=FPS에는 MangoHud가 필요합니다. 터미널에서 설치할 수 있습니다:
+l_fps3=Steam에서 게임을 마우스 오른쪽 버튼으로 클릭하고 속성 > 시작 옵션에 다음을 입력하세요:
+l_kapandi=Kadran이 종료되었습니다. 이 탭을 닫아도 됩니다.
+l_elle=관리자 권한을 받지 못했습니다. 터미널에서 실행하세요: {0}
+l_donanimyok=맞는 하드웨어를 찾지 못했습니다
+l_duvaryok=방화벽이 꺼져 있어 허용이 필요 없습니다
+l_kopyala=복사
+
+[hi]
+l_acik=यह टैब बंद कर सकते हैं, Kadran चलता रहेगा। दोबारा खोलने के लिए एप्लिकेशन मेनू से Kadran चुनें।
+l_kur=सेटअप
+l_alt=चुने हुए आइटम इंस्टॉल होंगे। Linux एक बार व्यवस्थापक पासवर्ड पूछेगा।
+l_guc=प्रोसेसर पावर
+l_guc2=वॉट के मान के लिए। Linux इसे सिर्फ़ एडमिन को दिखाता है, इसलिए एक सर्विस इंस्टॉल होती है। पैनल बंद होने पर वह भी रुक जाती है। वैकल्पिक।
+l_fan=पंखे और SATA ड्राइव के सेंसर
+l_fan2=मदरबोर्ड के पंखे या SATA ड्राइव का तापमान न दिखे तो इंस्टॉल करें। वैकल्पिक।
+l_menu=एप्लिकेशन मेनू
+l_menu2=Kadran को होम फ़ोल्डर में कॉपी करता है, आप इसे मेनू से खोलते हैं।
+l_fps=गेम में FPS
+l_fps2=FPS के लिए MangoHud चाहिए। टर्मिनल में इंस्टॉल कर सकते हैं:
+l_fps3=Steam में गेम पर राइट-क्लिक करें और Properties > Launch Options में यह लिखें:
+l_kapandi=Kadran बंद हो गया। यह टैब बंद कर सकते हैं।
+l_elle=व्यवस्थापक अनुमति नहीं मिली। टर्मिनल में चलाएँ: {0}
+l_donanimyok=मेल खाता हार्डवेयर नहीं मिला
+l_duvaryok=फ़ायरवॉल बंद है, अनुमति की ज़रूरत नहीं
+l_kopyala=कॉपी करें
