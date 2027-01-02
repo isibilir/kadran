@@ -246,7 +246,7 @@ public static class KadranSunucu
         {
             ProcessStartInfo i = new ProcessStartInfo(exe, "--output_stdout --no_console_stats --stop_existing_session --session_name Kadran " +
                 "--no_track_gpu --no_track_input --no_track_display --exclude dwm.exe --exclude explorer.exe");
-            i.UseShellExecute = false; i.RedirectStandardOutput = true; i.RedirectStandardError = true;
+            i.UseShellExecute = false; i.CreateNoWindow = true; i.RedirectStandardOutput = true; i.RedirectStandardError = true;
             Process p = new Process(); p.StartInfo = i; p.EnableRaisingEvents = true;
             p.OutputDataReceived += delegate(object s, DataReceivedEventArgs e) { if (e.Data != null) PmLine(e.Data); };
             p.ErrorDataReceived += delegate(object s, DataReceivedEventArgs e)
