@@ -18,6 +18,7 @@ Windows bilgisayarının sıcaklık, yük ve FPS gibi değerlerini aynı ağdaki
 - **Oyunda FPS:** Anlık FPS, kare süresi, ortalama ve en düşük değer, oyun başlayınca kendiliğinden gelir.
 - **Anlık güç:** Bilgisayarının o an yaklaşık kaç watt çektiğini gösterir.
 - **AMD X3D desteği:** 3D V-Cache çekirdeklerini ve işlemcinin sıcaklık sınırını ayrıca gösterir.
+- **NVIDIA CUDA:** NVIDIA kartı kendisi algılar. CUDA sürümünü, çekirdek sayısını, CUDA kullanan programları ve kartı ne kadar kullandıklarını gösterir.
 - **Görünümü senin:** Arka planı, kart renklerini ve kartların yerini değiştir. Kendi fotoğrafını da koyabilirsin.
 - **Her cihazda aynı:** Ayarların bilgisayarında durur. Telefonun kart sırası ayrı saklanır.
 - **11 dil:** Panel, tarayıcının dilinde açılır.
@@ -92,7 +93,7 @@ Steam, Epic, Riot, Xbox, GOG, Ubisoft, EA ve Rockstar klasörlerinden açılan o
 
 Video ve 3D tarafında Premiere Pro, After Effects, DaVinci Resolve, VEGAS Pro, CapCut, Filmora, Kdenlive, Shotcut, OpenShot, Media Composer, Media Encoder, HandBrake, FFmpeg, StaxRip, Blender, 3ds Max, Maya, Cinema 4D, Houdini, ZBrush, KeyShot, Unreal Editor, Unity, SketchUp, Rhino, SOLIDWORKS, Lumion ve Twinmotion listede. Listede olmayan programların adı tablete gönderilmez.
 
-Kadran yalnızca programın adına, dosya yoluna ve işlemci kullanımına bakar.
+Kadran programın adına, dosya yoluna ve işlemci kullanımına bakar. NVIDIA kartlarda hangi programların CUDA kullandığını ve kartı ne kadar kullandıklarını da okur. Bunun için listedeki video ve 3D programlarının CUDA'yı yükleyip yüklemediğine bakar, oyunlara dokunmaz.
 
 ## Sorun çıkarsa
 

@@ -18,6 +18,7 @@ A panel that came about to follow a Windows PC's temperatures, load and FPS from
 - **FPS in games:** Current FPS, frame time, average and lowest value appear on their own when a game starts.
 - **Live power:** Shows roughly how many watts your PC is using right now.
 - **AMD X3D support:** Shows the 3D V-Cache cores and the processor's temperature limit separately.
+- **NVIDIA CUDA:** Detects an NVIDIA card by itself. Shows the CUDA version, the number of cores, the programs using CUDA and how much of the card they use.
 - **Make it yours:** Change the background, the card colours and where the cards go. You can use your own photo too.
 - **The same on every device:** Your settings stay on your PC. The card order on your phone is kept separately.
 - **11 languages:** The panel opens in your browser's language.
@@ -92,7 +93,7 @@ Games started from Steam, Epic, Riot, Xbox, GOG, Ubisoft, EA and Rockstar folder
 
 For video and 3D, the list has Premiere Pro, After Effects, DaVinci Resolve, VEGAS Pro, CapCut, Filmora, Kdenlive, Shotcut, OpenShot, Media Composer, Media Encoder, HandBrake, FFmpeg, StaxRip, Blender, 3ds Max, Maya, Cinema 4D, Houdini, ZBrush, KeyShot, Unreal Editor, Unity, SketchUp, Rhino, SOLIDWORKS, Lumion and Twinmotion. The names of programs that aren't on it are never sent to the tablet.
 
-Kadran only looks at a program's name, file path and processor use.
+Kadran looks at a program's name, file path and processor use. On NVIDIA cards it also reads which programs use CUDA and how much of the card they use. To do this it checks whether the video and 3D programs on the list have loaded CUDA. It does not touch games.
 
 ## If something goes wrong
 

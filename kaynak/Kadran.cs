@@ -314,7 +314,7 @@ public static class KadranSunucu
     [DllImport("kernel32.dll")] static extern bool CloseHandle(IntPtr h);
     [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] static extern bool QueryFullProcessImageName(IntPtr h, uint flags, StringBuilder s, ref int n);
 
-    static string PathOf(uint pid)
+    public static string PathOf(uint pid)
     {
         IntPtr h = OpenProcess(0x1000, false, pid); // PROCESS_QUERY_LIMITED_INFORMATION
         if (h == IntPtr.Zero) return null;
@@ -400,7 +400,7 @@ public static class KadranSunucu
     {
         string f = AnyFps(), a;
         try { a = Activity(f); } catch (Exception) { a = "[]"; } // ad bulunamazsa panel calismaya devam eder
-        return f.Substring(0, f.Length - 1) + ",\"act\":" + a + ",\"av\":" + _av + "}";
+        return f.Substring(0, f.Length - 1) + ",\"act\":" + a + ",\"av\":" + _av + Cuda.Json() + "}";
     }
 
     // [{"k":tur,"n":ad,"f":onde mi,"c":islemci yuzdesi}]  2 saniyede bir yenilenir

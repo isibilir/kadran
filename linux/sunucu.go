@@ -122,6 +122,9 @@ func karsila(w http.ResponseWriter, r *http.Request) {
 	case "/fps.json":
 		f := fpsOku()
 		f["act"], f["av"], f["os"] = etkinlik(f), ayarSurum(), "linux"
+		if c := cudaOku(); len(c) > 0 {
+			f["cuda"] = c
+		}
 		yaz(w, f)
 	case "/ayar.json":
 		ayarKilit.Lock()
